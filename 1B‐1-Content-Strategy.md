@@ -9,6 +9,7 @@ Scarlet is a 45-year-old mother living in a suburban area. She loves spending ti
 Scarlet wants to create a beautiful garden that attracts birds and butterflies.
 She enjoys browsing online for new plants and gardening tools.
 Scarlet prefers plants that are easy to care for and can survive in her local climate without too much effort.
+**Expectation:**
 A wide selection of native plants and flowers that attract wildlife.
 Simple gardening guides and tips for maintaining a thriving garden.
 An easy-to-navigate website with clear pictures and descriptions of available plants.
