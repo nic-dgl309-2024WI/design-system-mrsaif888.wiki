@@ -5,13 +5,10 @@
 * Depending on its size and goals, Outback Nursery's objectives may include expanding its clients locally, nationally, or even internationally.
 ## User personas
 ### Scarlet
-Scarlet is a 45-year-old mother living in a suburban area. She loves spending time outdoors and is passionate about gardening.
-Scarlet wants to create a beautiful garden that attracts birds and butterflies.
-She enjoys browsing online for new plants and gardening tools.
-Scarlet prefers plants that are easy to care for and can survive in her local climate without too much effort.
+Scarlet is a 45-year-old mom who lives in the suburbs. She really enjoys being outside and loves taking care of her garden. Scarlet wants her garden to be full of beautiful flowers and plants that will bring birds and butterflies to visit. She likes looking online to find new plants and tools for her garden. Scarlet likes plants that don't need a lot of attention and can handle the weather where she lives without too much fuss.
 **Expectation:**
-A wide selection of native plants and flowers that attract wildlife.
-Simple gardening guides and tips for maintaining a thriving garden.
-An easy-to-navigate website with clear pictures and descriptions of available plants.
+Scarlet wants many different plants and flowers that belong where she lives and will bring animals to her garden.
+She wants easy instructions for taking care of her garden and making it healthy.
+Scarlet wants a website that's easy to use, with clear pictures and information about the plants she can buy.
 
 
