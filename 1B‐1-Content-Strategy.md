@@ -6,6 +6,7 @@
 ## User personas
 ### Scarlet
 Scarlet is a 45-year-old mom who lives in the suburbs. She really enjoys being outside and loves taking care of her garden. Scarlet wants her garden to be full of beautiful flowers and plants that will bring birds and butterflies to visit. She likes looking online to find new plants and tools for her garden. Scarlet likes plants that don't need a lot of attention and can handle the weather where she lives without too much fuss.
+
 **Expectation:**
 Scarlet wants many different plants and flowers that belong where she lives and will bring animals to her garden.
 She wants easy instructions for taking care of her garden and making it healthy.
