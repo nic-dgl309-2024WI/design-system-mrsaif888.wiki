@@ -57,9 +57,9 @@ David wants a website that's easy to use, even if he doesn't know much about gar
 3. Product Search or Filter Options
 ### Blog Page
 1. List of Blog Posts
-1.1 Blog Post 1
-1.2 Blog Post 2
-1.3 Blog Post 3
+*  Blog Post 1
+*  Blog Post 2
+*  Blog Post 3
 2.  Load More Button.  
 
 
