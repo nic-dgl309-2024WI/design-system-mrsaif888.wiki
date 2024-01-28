@@ -53,6 +53,9 @@ David wants a website that's easy to use, even if he doesn't know much about gar
 4. Awards and Recognition
 ### Products Page
 1. Product Categories
+* Subcategory 1
+* Subcategory 2
+* Subcategory 3
 2. Featured Products
 3. Product Search or Filter Options
 ### Blog Page
