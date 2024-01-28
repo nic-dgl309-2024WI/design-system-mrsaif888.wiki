@@ -13,13 +13,26 @@ He wants to make a little garden on his balcony so he can use fresh herbs and ve
 David likes to look online for ideas and tips about gardening.
 He wants plants that don't need a lot of care and can grow well in pots and small spaces.
 ### Need statement
+**For Scarlet**
 Scarlet wants many different plants and flowers that belong where she lives and will bring animals to her garden.
 She wants easy instructions for taking care of her garden and making it healthy.
 Scarlet wants a website that's easy to use, with clear pictures and information about the plants she can buy.
-
+**For David**
 David wants to buy herb and vegetable plants that are not too expensive and can grow in containers.
 He also wants simple instructions on how to take care of his plants and use his small garden space well.
 David wants a website that's easy to use, even if he doesn't know much about gardening.
-
+## Call to actions
+* business goal: Discover our extensive assortment of plants and gardening tools to enhance your outside area right now.
+* business goal: Explore the excellent plants and items that Outback Nursery offers for delivery across the country. Get now and have the splendor of nature delivered right to your home.
+* business goal: For daily updates and inspiration about gardening, follow us on social media. Come and join our group now.
+## Content outline
+### Universal content
+1. Header
+* Home
+* About Us
+* Products 
+* Services
+* Contact Us
+2. Footer
 
 
